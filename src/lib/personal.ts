@@ -5,7 +5,7 @@ export const personalData = {
   givenName: "Stevan",
   knowsAbout: [
     "Software engineering",
-    "AI-assisted software development",
+    "Full-stack development",
     "Backend engineering",
     "Distributed systems",
     "Event-driven architecture",
@@ -14,6 +14,8 @@ export const personalData = {
     "Node.js",
     "TypeScript",
     "NestJS",
+    "React",
+    "Next.js",
     "Apache Kafka",
     "PostgreSQL",
     "Redis",
@@ -26,8 +28,8 @@ export const personalData = {
   name: "Stevan Pavlović",
   portrait: { height: 800, url: "/portraits/portrait-800.webp", width: 800 },
   summary:
-    "Hi, I’m Stevan. I have been a software engineer for more than eleven years, across many stacks and teams. Since 2024 I have worked as an AI-powered engineer, and I ship faster than ever. My work runs in fintech, betting, healthtech and fleet logistics.",
-  title: "Software Engineer · Tech Lead",
+    "Hi, I’m Stevan. I am a senior full-stack engineer with eleven years of work, from the database to the UI. I use Node.js and NestJS on the server and React and Next.js in the browser. I am the co-founder and CTO of Safety Real Time. My work runs in fintech, betting, healthtech and fleet logistics.",
+  title: "Senior Full-Stack Engineer (Node.js, TypeScript, React)",
   website: "https://stevanpavlovic.com",
 } as const;
 

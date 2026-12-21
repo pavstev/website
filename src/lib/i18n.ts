@@ -2,8 +2,8 @@ export const en = {
   about: {
     crumb: "About",
     facts: {
-      agents: "AI agents in daily work since 2024",
       label: "In short",
+      stack: "Node.js, NestJS, React and Next.js",
       years: "{n} years of code",
     },
     metaTitle: "About me · Stevan Pavlović",
@@ -143,11 +143,11 @@ export const en = {
     },
   },
   linkedinCover: {
-    line: "Full stack · AI agents · Tech lead",
+    line: "Full stack · Node.js · TypeScript · React",
   },
   llms: {
     about:
-      "Software engineer and tech lead. More than eleven years across many stacks and teams, in fintech, betting, healthtech and fleet logistics.",
+      "Senior full-stack engineer. Eleven years from the database to the UI, with Node.js, NestJS, React and Next.js, in fintech, betting, healthtech and fleet logistics.",
     aboutPage: "About: who I am and what I care about",
     alsoWritten: "Also written as {name}.",
     blog: "Blog",
@@ -176,11 +176,11 @@ export const en = {
   meta: {
     brandTitle: "{title} · Stevan Pavlović",
     description:
-      "Stevan Pavlović is a software engineer and tech lead with 11+ years across many stacks in fintech, betting, healthtech and logistics.",
-    imageAlt: "Stevan Pavlović, software engineer",
+      "Stevan Pavlović is a senior full-stack engineer with 11 years of Node.js, TypeScript and React in fintech, betting, healthtech and logistics.",
+    imageAlt: "Stevan Pavlović, senior full-stack engineer",
     resume: "Résumé of Stevan Pavlović",
     shortName: "Stevan",
-    title: "Stevan Pavlović · Software engineer",
+    title: "Stevan Pavlović · Senior full-stack engineer",
   },
   motion: {
     hint: "Clouds, stars and light effects",

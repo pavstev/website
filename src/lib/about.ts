@@ -44,7 +44,7 @@ export const yearsOfCode = (cv: Cv): number => {
 export const aboutFacts = (cv: Cv): string[] => [
   en.about.facts.years.replace("{n}", () => String(yearsOfCode(cv))),
   industries.map((industry) => industry.word).join(en.industries.separator),
-  en.about.facts.agents,
+  en.about.facts.stack,
 ];
 
 export const aboutRoad = (cv: Cv): RoadItem[] => {
