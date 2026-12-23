@@ -124,7 +124,7 @@ export const en = {
       },
       fintech: {
         facts:
-          "I led the back end of LaunchPad, a core-banking platform. I kept its Symfony monolith running while I designed Syllo, the rewrite as NestJS microservices with typed gRPC contracts and events over Kafka and Redis. Every service that moves money checks balances double-entry style and handles each command only once, so concurrent load cannot leave accounts out of step.",
+          "I led the back end of LaunchPad, a core-banking platform. I kept its Symfony monolith running while I designed Syllo, the rewrite as NestJS microservices with typed gRPC contracts and events over Kafka and Redis. Every service that moves money checks balances double-entry style and handles each command only once, so concurrent load cannot leave a wrong balance.",
         title: "Fintech",
         word: "fintech",
       },

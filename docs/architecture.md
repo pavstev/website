@@ -162,7 +162,7 @@ Project facts by area. Read the bullet for the area you change. Rules for design
 - The production knip pass catches code that only tests import. Test-only helpers are excluded in `knip.config.ts`.
 - `check` changes no tracked file. `pnpm fix` applies Prettier and ESLint fixes.
 - `.github/workflows/ci.yml` runs `pnpm install --frozen-lockfile` and `pnpm check` on pushes and pull requests, and fails when the tree changes.
-- `images.yml`, `profile.yml`, `indexnow.yml` and `blog-publish.yml` run on `main` only. Each opens one labelled issue on failure and closes it on the next good run.
+- `images.yml`, `profile.yml`, `indexnow.yml` and `blog-publish.yml` run on `main` only. Each opens one labeled issue on failure and closes it on the next good run.
 - A push made with `GITHUB_TOKEN` starts no other workflow. Dependabot opens grouped weekly updates.
 
 ## Deploy
