@@ -632,19 +632,19 @@
     0 0 4px
       color-mix(
         in srgb,
-        var(--glow-tone) calc(var(--glow, 0) * 80%),
+        var(--glow-tone) calc(var(--glow, 0) * 100%),
         transparent
       ),
     0 0 10px
       color-mix(
         in srgb,
-        var(--glow-tone) calc(var(--glow, 0) * 55%),
+        var(--glow-tone) calc(var(--glow, 0) * 88%),
         transparent
       ),
     0 0 18px
       color-mix(
         in srgb,
-        var(--glow-tone) calc(var(--glow, 0) * 35%),
+        var(--glow-tone) calc(var(--glow, 0) * 56%),
         transparent
       );
 

@@ -83,7 +83,7 @@ const cardRects = (): { controls: Rect[]; texts: Rect[] } => {
 const questionOf = (city: null | string): string =>
   city === null ? en.sky.askPlain : fillText(en.sky.askCity, { city });
 
-export const SkyBubble = (): null | ReactElement => {
+export const SkyBubble = (): ReactElement => {
   const [view, setView] = useState<View>({ phase: "gone" });
   const [spot, setSpot] = useState<SkySpot | undefined>(currentSpot);
   const [placed, setPlaced] = useState<Placed>();
@@ -213,7 +213,7 @@ export const SkyBubble = (): null | ReactElement => {
     });
   }, [view, spot, tick]);
 
-  if (view.phase === "gone") return null;
+  if (view.phase === "gone") return <></>;
 
   const show = async (): Promise<void> => {
     if (view.phase !== "ask") return;

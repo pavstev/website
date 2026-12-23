@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { type ReactElement, useEffect } from "react";
 
 import { type CondenseRange, useCondense } from "@/components/ui/sticky-header";
 
@@ -31,7 +31,7 @@ const measureTitle = (): CondenseRange | undefined => {
 const ramp = (value: number, to: number): string =>
   Math.min(1, Math.max(0, value / to)).toFixed(3);
 
-export const BarSpy = (): null => {
+export const BarSpy = (): ReactElement => {
   const progress = useCondense(measureTitle);
 
   useEffect(() => {
@@ -53,5 +53,5 @@ export const BarSpy = (): null => {
     };
   }, [progress]);
 
-  return null;
+  return <></>;
 };

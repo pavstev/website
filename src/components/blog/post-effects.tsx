@@ -211,7 +211,7 @@ const mountCopyButtons = (): (() => void) => {
   };
 };
 
-export const PostEffects = (): null | ReactElement => {
+export const PostEffects = (): ReactElement => {
   const [zoom, setZoom] = useState<null | ZoomTarget>(null);
   const [zoomOpen, setZoomOpen] = useState(false);
 
@@ -236,7 +236,7 @@ export const PostEffects = (): null | ReactElement => {
     };
   }, []);
 
-  if (zoom === null) return null;
+  if (zoom === null) return <></>;
   return (
     <Lightbox
       alt={zoom.alt}
