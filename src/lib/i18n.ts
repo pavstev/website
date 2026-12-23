@@ -130,13 +130,13 @@ export const en = {
       },
       fleet: {
         facts:
-          "As CTO I lead the architecture of a cloud fleet management platform for enterprise trucking operators, from the driver apps to the live operations dashboards. Vehicle and driver events travel over Redis pub/sub and reach those dashboards in under a second. Safety incidents such as failed pre-trip inspections and accident reports go straight to the people on duty, and compliance modules track renewals, inspections and driver scorecards.",
+          "As CTO I lead the architecture of a cloud fleet management platform for trucking fleets, from the driver apps to the live operations dashboards. Vehicle and driver events travel over Redis pub/sub and reach those dashboards in real time. Safety incidents such as failed pre-trip inspections and accident reports go straight to the people on duty, and compliance modules track renewals, inspections and driver scorecards.",
         title: "Fleet logistics",
         word: "fleet logistics",
       },
       healthtech: {
         facts:
-          "I moved a healthcare education platform from a PHP and Symfony monolith to independently deployable AWS services, without a gap in delivery. I built its video transcoding pipelines with safe retries and a traceable state at every step, and audit logs across the whole media flow for compliance.",
+          "I built the video transcoding pipelines of a healthcare education platform on AWS, with safe retries and a traceable state at every step. I also worked on its images, from video thumbnails to cover uploads, and added audit logs across the whole media flow for compliance.",
         title: "Healthtech",
         word: "healthtech",
       },
