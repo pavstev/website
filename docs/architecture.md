@@ -52,7 +52,7 @@ Project facts by area. Read the bullet for the area you change. Rules for design
 
 - `src/lib/products.ts` is hand-written: one product, Safety Real Time. Role, period and line come from `en.products.items`. Colors come from `productPalette` in `theme.ts`.
 - `product-marks.ts` holds the mark paths. Products feed the tiles, the `/work` JSON-LD (`workGraph`), `llms.txt`, the `/mcp` `products` tool and the profile README.
-- `/resume.pdf` is the committed `src/assets/resume.pdf`, copied from `out/cv.pdf` of the private poslovi repo (`make cv`). `resume-file.ts` reads it. `src/data/cv.json` comes from the same poslovi export (`out/cv.json`): the "Personal project" roles become `projects.items`, and `workRights`, `pictureUrl`, company `skills` and links are site-only fields. Update the PDF and the JSON together.
+- `/resume.pdf` is the committed `src/assets/resume.pdf`, copied from `out/Stevan-Pavlovic-CV-Europe.pdf` of the private poslovi repo (`make cv`), the copy with no photo and no phone number. `resume-file.ts` reads it. `src/data/cv.json` comes from the same poslovi export (`out/cv.json`): the "Personal project" roles become `projects.items`, and `workRights`, `pictureUrl`, company `skills` and links are site-only fields. Update the PDF and the JSON together.
 - `resume-facts.ts` reads the page count and size from the built PDF for the tooltip. It fails the build when it finds no page count.
 - `og-image.jpg` and `linkedin-cover.png` are made by `scripts/generate-images.ts`: one frame of the night sky from `nightScene`, rendered in headless Chrome on SwiftShader.
 - `.github/workflows/images.yml` runs it on a push that touches its inputs, commits changed images and pushes. A failure opens one `images-sync` issue.
