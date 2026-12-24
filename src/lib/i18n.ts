@@ -124,7 +124,7 @@ export const en = {
       },
       fintech: {
         facts:
-          "I led the back end of LaunchPad, a core-banking platform. I kept its Symfony monolith running while I designed Syllo, the rewrite as NestJS microservices with typed gRPC contracts and events over Kafka and Redis. Every service that moves money checks balances double-entry style and handles each command only once, so concurrent load cannot leave a wrong balance.",
+          "I led the back end of LaunchPad, a core-banking platform. I kept its Symfony monolith running while I designed Syllo, the rewrite as NestJS microservices with typed gRPC contracts and events over Kafka and Redis. I also wrote the shared base of the new services, their events and their releases on Kubernetes. When I left after a year, almost everything had moved.",
         title: "Fintech",
         word: "fintech",
       },
@@ -136,7 +136,7 @@ export const en = {
       },
       healthtech: {
         facts:
-          "I built the video transcoding pipelines of a healthcare education platform on AWS, with safe retries and a traceable state at every step. I also worked on its images, from video thumbnails to cover uploads, and added audit logs across the whole media flow for compliance.",
+          "I took over and repaired the video transcoding pipeline of a healthcare education platform on AWS. A step that fails can run again safely, and every step has a status you can trace. I also worked on its images, from video thumbnails to cover uploads, and added audit logs across the whole media flow for compliance.",
         title: "Healthtech",
         word: "healthtech",
       },
