@@ -155,13 +155,13 @@ export const stepCopy = (): Record<StepId, StoryCopy> => ({
   c06: {
     eyebrow: "Agents",
     line: "One plugin for every agent",
-    note: "The harness lives in its own public repo, tackroom. Claude Code and Cursor install it as a plugin, and Opencode gets a generated one. Generated files carry a marker that says they are ours. A file without the marker is yours and is never touched.",
+    note: "The harness lives in its own public repo. Claude Code and Cursor install it as a plugin, and Opencode gets a generated one. Generated files carry a marker that says they are ours. A file without the marker is yours and is never touched.",
     strip: {
       command:
-        'rg -o "generated-by: tackroom" .cursor/rules .cursor/agents/worker.md',
+        'rg -o "generated-by: ps-harness" .cursor/rules .cursor/agents/worker.md',
       output: [
-        ".cursor/rules/claude-global.mdc:generated-by: tackroom",
-        ".cursor/agents/worker.md:generated-by: tackroom",
+        ".cursor/rules/claude-global.mdc:generated-by: ps-harness",
+        ".cursor/agents/worker.md:generated-by: ps-harness",
       ],
     },
   },

@@ -1,7 +1,7 @@
 import { type CatalogSkill, type LoopPhase } from "../lib/story/skill-map.ts";
 
 export const storyMeta = {
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-30",
 };
 
 export const skillCatalog = {

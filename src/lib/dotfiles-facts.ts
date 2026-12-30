@@ -33,7 +33,7 @@ type HarnessCounts = Pick<
 
 const owner = "pavstev";
 const dotfilesRepo = "dotfiles";
-const harnessRepo = "tackroom";
+const harnessRepo = "harness";
 const plugin = "plugins/ps";
 const crate = "crates/agent-config";
 
